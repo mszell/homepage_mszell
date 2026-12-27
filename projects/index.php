@@ -26,6 +26,7 @@ echo $featuredarea;
 			<p>ITU's funding share: 1,404,000 DKK (~188,000 EUR)<br>
 			Funding 1 research software engineer (Manuel Knepper) and 1 visualization expert (Moritz Stefaner)</p>
 			<b>Output</b><br>
+			<a href="../downloads/szell2026gpp.pdf"><div class="filepdf">GrowBikeNet (2026)</div></a><br>
 			<a href="https://github.com/BikeNetKit"><div class="linkexternal">Software BikeNetKit</div></a><br>
 			<a href="https://bikenetkit.org"><div class="linkexternal">Visualization BikeNetKit</div></a>
 		</td></tr>
@@ -40,6 +41,9 @@ echo $featuredarea;
 			<p>ITU's funding share: 298,725 EUR<br>
 			Funding 1 PhD student (Clément Sebastiao)</p>
 			<b>Output</b><br>
+			<a href="../downloads/szell2026gpp.pdf"><div class="filepdf">GrowBikeNet (2026)</div></a> &nbsp; <a href="https://bikenetkit.org/growbikenet"><div class="linkexternal">Software</div></a><br>
+			<a href="../downloads/sebastiao2026rvr.pdf"><div class="filepdf">Political delays in bicycle network development (2026)</div></a><br>
+			<a href="../downloads/sebastiao2026tob.pdf"><div class="filepdf">Transport network growth (2026)</div></a><br>
 			<a href="../downloads/wolf2025cam.pdf"><div class="filepdf">CoolWalks (2025)</div></a><br>
 			<a href="../downloads/aiello2025uhb.pdf"><div class="filepdf">Highways are social barriers (2025)</div></a><br>
 			<a href="../downloads/lonardi2025cub.pdf"><div class="filepdf">Optimal transport routing (2025)</div></a><br>
