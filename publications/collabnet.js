@@ -1,7 +1,7 @@
 var width = 600,
     height = 600,
     curyear = new Date().getFullYear();
-    squeezeby = 0.95
+    squeezeby = 1.05
 
 var force = d3.layout.force()
     .charge(-1000)
@@ -14,7 +14,7 @@ var svg = d3.select("#collabnet").append("svg")
     .attr("width", width)
     .attr("height", height);
 
-d3.json("mszellcollabnet20250430.json", function(error, graph) {
+d3.json("mszellcollabnet20270101.json", function(error, graph) {
   var nodeMap = {};
     graph.nodes.forEach(function(x) { nodeMap[x.name] = x; });
     graph.links = graph.links.map(function(x) {
@@ -43,7 +43,7 @@ d3.json("mszellcollabnet20250430.json", function(error, graph) {
       .data(graph.nodes)
       .enter().append("circle")
       .attr("class", "node")
-      .attr("r", function(d) { return 6+2*Math.max(d.yearlast-d.yearfirst, 0); })
+      .attr("r", function(d) { return 5+Math.round(1.6*Math.max(d.yearlast-d.yearfirst, 0)); })
       .style("fill", function(d) { 
         if (curyear-d.yearlast > 9) {return "#D9D9D9";} // 10y+ old is barely visible
         else {return "#9"+Math.max(Math.min(9-(d.yearlast-(curyear-9)), 9), 0)+""+Math.max(Math.min(9-(d.yearlast-(curyear-9)), 9), 0)+""; }

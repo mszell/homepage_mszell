@@ -31,7 +31,7 @@ echo $featuredarea;
 
 <details>
     <summary style="position: relative; z-index: 10; text-shadow: 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff;">Legend</summary>
-    <p style="position: relative; z-index: 11; text-shadow: 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff; font-size: 90%;">Last update 2025-04-30<br>
+    <p style="position: relative; z-index: 11; text-shadow: 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff; font-size: 90%;">Last update 2027-01-01<br>
       Node color: Most recent date of publication with me<br>
       Node size: Duration of collaboration with me<br>
       Link weight: Number of co-publications<br>
